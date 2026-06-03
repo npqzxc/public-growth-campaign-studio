@@ -1,0 +1,1 @@
+"""Market Campaign application package."""
