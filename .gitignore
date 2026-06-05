@@ -1,3 +1,16 @@
 patch/*
 !patch/.gitkeep
 .DS_Store
+__pycache__/
+*.py[cod]
+*.sqlite3-shm
+*.sqlite3-wal
+*.sqlite3-journal
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+.env
+.env.*
+.vscode/
+.idea/
